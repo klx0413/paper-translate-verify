@@ -1,0 +1,11 @@
+This is a synthetic example, not a real paper. The binding affinity of the
+surface-bound intermediate is 12.3 kJ/mol at 298 K, while the activation
+barrier is 45 kJ/mol [12]. The turnover frequency reaches 3.2 per second only
+if the coverage does not exceed 0.8. Although the binding affinity is measured,
+the reaction order is not reported in this synthetic text (Author, 2020). The
+method lacks a control for surface binding affinity, which limits the
+interpretation.
+
+The observed rate follows $k = A e^{-E_a/RT}$, where A is the pre-exponential
+factor. No solvent effect was found, but the data never exceed the detection
+limit of 0.01 mmol/L.
