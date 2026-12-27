@@ -1,0 +1,21 @@
+{
+  "schema_version": "paper-translate-verify/result-contract/v1",
+  "envelope": {
+    "case_id": "copied verbatim from /input/case.json; never self-generated",
+    "status": "success | partial | refused",
+    "status_reason": "human-readable reason when status != success",
+    "sources": ["source document names actually read"],
+    "uncertainty": [{"seg_id": "p1", "uncertainty": "phrase translated with low confidence and its tentative rendering"}],
+    "change_records": [{"seg_id": "p1", "change": "what changed and why", "at": "ISO time"}],
+    "limits": ["honest limitations of this run"]
+  },
+  "track": {
+    "source_language": "en | zh | unknown (auto-guessed)",
+    "target_language": "zh by default; follow /input/task.md",
+    "glossary": {"entries": [{"source", "target", "locked", "first_seen", "count", "sections"}], "unit_maps": []},
+    "segments": [{"seg_id", "locator": {"page", "section", "block"}, "source", "translation", "rationale", "uncertainty", "issues"}],
+    "audit": {"segment_count", "passed_count", "failed_count", "issues", "segment_results"},
+    "verification": {"segment_coverage": {...}, "term_consistency": {...}}
+  },
+  "note": "If /input/case.json declares an output_contract, build_result.py merges those field names into result.json (unfilled ones stay null) so all original contract fields are present."
+}
