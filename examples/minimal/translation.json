@@ -1,0 +1,17 @@
+{
+  "segments": [
+    {
+      "seg_id": "p1",
+      "translation": "这是一个合成示例，不是真实论文。表面结合中间体的结合亲和力为 12.3 kJ/mol（298 K 时），而活化能垒为 45 kJ/mol [12]。仅当覆盖度不超过 0.8 时，转换频率才达到每秒 3.2。虽然结合亲和力已被测量，但该合成文本未报告反应级数 (Author, 2020)。该方法缺乏对表面结合亲和力的对照，这限制了其解释。",
+      "rationale": "锁定术语 binding affinity→结合亲和力；数字、单位、[12] 与 (Author, 2020) 原样保留；only if→仅当、Although→虽然、does not exceed→不超过、not reported→未报告、lacks→缺乏。",
+      "uncertainty": ""
+    },
+    {
+      "seg_id": "p2",
+      "translation": "观测速率遵循 $k = A e^{-E_a/RT}$，其中 A 为指前因子。未发现溶剂效应，但数据从未超过 0.01 mmol/L 的检出限。",
+      "rationale": "公式原样保留；pre-exponential factor→指前因子、detection limit→检出限；No→未、never→从未。",
+      "uncertainty": ""
+    }
+  ],
+  "note": "Synthetic example translation. NOT an official contest answer."
+}
