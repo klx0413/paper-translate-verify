@@ -1,0 +1,8 @@
+{
+  "case_id": "example-minimal",
+  "source_file": "source.txt",
+  "note": "Synthetic self-test case. NOT an official contest case; do not treat its outputs as a prepared answer.",
+  "output_contract": {
+    "bilingual_alignment": "paragraph-level source/translation pairs"
+  }
+}
