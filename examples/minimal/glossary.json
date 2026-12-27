@@ -1,0 +1,12 @@
+{
+  "entries": [
+    {"source": "binding affinity", "target": "结合亲和力", "locked": true, "count": 3, "sections": ["body"]},
+    {"source": "activation barrier", "target": "活化能垒", "locked": true, "count": 1, "sections": ["body"]},
+    {"source": "turnover frequency", "target": "转换频率", "locked": true, "count": 1, "sections": ["body"]},
+    {"source": "reaction order", "target": "反应级数", "locked": true, "count": 1, "sections": ["body"]},
+    {"source": "pre-exponential factor", "target": "指前因子", "locked": true, "count": 1, "sections": ["body"]},
+    {"source": "detection limit", "target": "检出限", "locked": true, "count": 1, "sections": ["body"]}
+  ],
+  "unit_maps": [],
+  "note": "Synthetic example glossary. NOT an official contest answer."
+}
